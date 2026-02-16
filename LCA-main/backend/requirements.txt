@@ -1,0 +1,10 @@
+django
+djangorestframework
+django-cors-headers
+pandas
+numpy
+scikit-learn
+shap
+reportlab
+openpyxl
+openai
